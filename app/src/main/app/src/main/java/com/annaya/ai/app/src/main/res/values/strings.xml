@@ -1,0 +1,7 @@
+
+<resources>
+    <string name="app_name">ANNAYA AI</string>
+    <string name="welcome_message">Hello! I am ANNAYA. How can I help you?</string>
+    <string name="input_hint">Ask ANNAYA anything...</string>
+    <string name="talk_button">Talk to ANNAYA</string>
+</resources>
